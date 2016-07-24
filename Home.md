@@ -1,1 +1,1 @@
-Welcome to the androrat wiki!how on earth do I send a ping to control a phone remotely. I'm really new to this all but am very eager to learn. I want to help with Keeping the Internet safe. I believe with all of me that world war three will be a battle on the internet.
+Welcome to the androrat wiki!
