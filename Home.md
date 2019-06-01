@@ -1,1 +1,1 @@
-Welcome to the androrat wiki!
+Welcome to the androrat wiloloolki!
